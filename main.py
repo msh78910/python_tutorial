@@ -5,6 +5,9 @@ for w in words:
     print (w, len(w))
 
 
+# هیچ وقت روی مجموعه اصلی پیمایش نکنیم. چون ممکنه با دستکاری هر عضو، حذف یا افزودن، 
+# وضعیت مجموعه، در حین پیمایش عوض بشه و بخاطر تغییر اندیس، یک عضو دوبار دیده بشه 
+# یا از روی یک عضو کلا بپره
 users = {'mohammad':'active', "Sara":'active', 
          "morteza": 'inactive', "shahaab":'active'}
 # strategy: iterate over a COPY
